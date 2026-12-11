@@ -1,15 +1,15 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ROUTES } from "../app/routes";
-import { StatusBadge } from "../components/StatusBadge";
-import { Button } from "../components/Button";
+import StatusBadge from "../components/StatusBadge";
+import Button from "../components/Button";
 import {
   getApiErrorMessage,
   getSubmissionHistory,
 } from "../services/studentsApi";
 import type { HistoryRecord } from "../types/student";
 
-export function HistoryPage() {
+export default function HistoryPage() {
   const [records, setRecords] = useState<HistoryRecord[]>([]);
   const [search, setSearch] = useState("");
   const [status, setStatus] = useState("All");

@@ -1,13 +1,13 @@
 import { useNavigate } from 'react-router-dom'
 import { ROUTES } from '../../app/routes'
-import { Button } from '../../components/Button'
-import { AcademicInformationSection } from './components/AcademicInformationSection'
-import { CourseSelectionSection } from './components/CourseSelectionSection'
-import { EntranceExaminationSection } from './components/EntranceExaminationSection'
-import { PersonalInformationSection } from './components/PersonalInformationSection'
+import Button from '../../components/Button'
+import AcademicInformationSection from './components/AcademicInformationSection'
+import CourseSelectionSection from './components/CourseSelectionSection'
+import EntranceExaminationSection from './components/EntranceExaminationSection'
+import PersonalInformationSection from './components/PersonalInformationSection'
 import { useStudentAssessmentForm } from './useStudentAssessmentForm'
 
-export function StudentAssessmentPage() {
+export default function StudentAssessmentPage() {
   const navigate = useNavigate()
   const assessment = useStudentAssessmentForm()
   const { errors, isSubmitting } = assessment.form.formState

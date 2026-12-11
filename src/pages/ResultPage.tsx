@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ROUTES } from '../app/routes'
 import { usePortal } from '../context/usePortal'
 
-export function ResultPage() {
+export default function ResultPage() {
   const { result } = usePortal()
   if (!result) return null
 

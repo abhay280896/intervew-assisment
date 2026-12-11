@@ -2,12 +2,12 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { ROUTES } from "../app/routes";
-import { Button } from "../components/Button";
+import Button from "../components/Button";
 import { signIn, registerAccount, getSignedInEmail } from "../services/auth";
 
 type AuthFields = { name: string; email: string; password: string };
 
-export function AuthPage({ mode }: { mode: "login" | "register" }) {
+export default function AuthPage({ mode }: { mode: "login" | "register" }) {
   const navigate = useNavigate();
   const location = useLocation();
   const [formError, setFormError] = useState("");

@@ -4,15 +4,15 @@ import type {
   UseFormRegister,
   UseFormRegisterReturn,
 } from 'react-hook-form'
-import { Field } from '../../../components/Field'
+import Field from '../../../components/Field'
 import { categoryOrder, subjectLabel } from '../../../data/courses'
 import type { CourseCategory } from '../../../data/courses'
 import type { Subject } from '../../../types/student'
 import { validateSubjectMark } from '../../../utils/validation'
 import type { StudentAssessmentFormValues } from '../model'
-import { AssessmentSection } from './AssessmentSection'
+import AssessmentSection from './AssessmentSection'
 
-export function AcademicInformationSection({
+export default function AcademicInformationSection({
   category,
   errors,
   onCategoryChange,

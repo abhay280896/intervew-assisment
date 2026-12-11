@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-export function AssessmentSection({
+export default function AssessmentSection({
   step,
   title,
   description,

@@ -1,10 +1,10 @@
 import type { FieldErrors, UseFormRegister } from 'react-hook-form'
 import type { StudentAssessmentFormValues } from '../model'
-import { AssessmentSection } from './AssessmentSection'
+import AssessmentSection from './AssessmentSection'
 
 type ExamFieldName = 'jeeQualified' | 'neetQualified'
 
-export function EntranceExaminationSection({
+export default function EntranceExaminationSection({
   errors,
   examRule,
   jeeQualified,

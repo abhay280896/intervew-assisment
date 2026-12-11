@@ -2,36 +2,20 @@ import { lazy, Suspense } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { ROUTES } from "./app/routes";
 import "./App.css";
-import { PortalLayout } from "./components/PortalLayout";
+import PortalLayout from "./components/PortalLayout";
 import {
   RequireAuthentication,
   RequireResult,
 } from "./components/ProtectedRoutes";
-import { ScrollToTop } from "./components/ScrollToTop";
-import { PortalProvider } from "./context/PortalProvider";
+import ScrollToTop from "./components/ScrollToTop";
+import PortalProvider from "./context/PortalProvider";
 
-const AuthPage = lazy(() =>
-  import("./pages/AuthPage").then((module) => ({ default: module.AuthPage })),
-);
-const HistoryPage = lazy(() =>
-  import("./pages/HistoryPage").then((module) => ({
-    default: module.HistoryPage,
-  })),
-);
-const NotFoundPage = lazy(() =>
-  import("./pages/NotFoundPage").then((module) => ({
-    default: module.NotFoundPage,
-  })),
-);
-const ResultPage = lazy(() =>
-  import("./pages/ResultPage").then((module) => ({
-    default: module.ResultPage,
-  })),
-);
-const StudentAssessmentPage = lazy(() =>
-  import("./features/assessment/StudentAssessmentPage").then((module) => ({
-    default: module.StudentAssessmentPage,
-  })),
+const AuthPage = lazy(() => import("./pages/AuthPage"));
+const HistoryPage = lazy(() => import("./pages/HistoryPage"));
+const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
+const ResultPage = lazy(() => import("./pages/ResultPage"));
+const StudentAssessmentPage = lazy(
+  () => import("./features/assessment/StudentAssessmentPage"),
 );
 
 function App() {

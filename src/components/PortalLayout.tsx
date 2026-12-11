@@ -1,10 +1,10 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { ROUTES } from "../app/routes";
 import { STORAGE_KEYS } from "../app/storageKeys";
-import { Button } from "./Button";
+import Button from "./Button";
 import { signOut } from "../services/auth";
 
-export function PortalLayout() {
+export default function PortalLayout() {
   const navigate = useNavigate();
   const email =
     sessionStorage.getItem(STORAGE_KEYS.signedInUser) || "Student account";

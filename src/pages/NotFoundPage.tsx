@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ROUTES } from '../app/routes'
 
-export function NotFoundPage() {
+export default function NotFoundPage() {
   return (
     <main className="not-found-page">
       <p className="eyebrow">404 · PAGE NOT FOUND</p>

@@ -30,7 +30,7 @@ function getStoredResult(): EligibilityResult | null {
   }
 }
 
-export function PortalProvider({ children }: { children: ReactNode }) {
+export default function PortalProvider({ children }: { children: ReactNode }) {
   const [result, setResult] = useState<EligibilityResult | null>(getStoredResult)
   const value = useMemo(() => ({
     result,

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-export function Field({ label, error, required, children }: {
+export default function Field({ label, error, required, children }: {
   label: string
   error?: string
   required?: boolean

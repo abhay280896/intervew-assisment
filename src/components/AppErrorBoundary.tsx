@@ -4,7 +4,7 @@ import type { ErrorInfo, ReactNode } from 'react'
 type AppErrorBoundaryProps = { children: ReactNode }
 type AppErrorBoundaryState = { hasError: boolean }
 
-export class AppErrorBoundary extends Component<AppErrorBoundaryProps, AppErrorBoundaryState> {
+export default class AppErrorBoundary extends Component<AppErrorBoundaryProps, AppErrorBoundaryState> {
   state: AppErrorBoundaryState = { hasError: false }
 
   static getDerivedStateFromError(): AppErrorBoundaryState {

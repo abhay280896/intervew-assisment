@@ -1,4 +1,4 @@
-export function StatusBadge({ eligible }: { eligible: boolean }) {
+export default function StatusBadge({ eligible }: { eligible: boolean }) {
   return (
     <span className={`status-pill ${eligible ? 'eligible' : 'rejected'}`}>
       <span />

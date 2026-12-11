@@ -1,13 +1,13 @@
 import type { FieldErrors, UseFormRegister } from 'react-hook-form'
-import { Field } from '../../../components/Field'
+import Field from '../../../components/Field'
 import {
   validateStudentAge,
   validateStudentName,
 } from '../../../utils/validation'
 import type { StudentAssessmentFormValues } from '../model'
-import { AssessmentSection } from './AssessmentSection'
+import AssessmentSection from './AssessmentSection'
 
-export function PersonalInformationSection({
+export default function PersonalInformationSection({
   errors,
   register,
 }: {
